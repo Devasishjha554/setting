@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MindfulAI Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                        "surface-dark": "#192633", // Derived from component input bg
+                        "border-dark": "#324d67", // Derived from component border
+                        "text-secondary": "#92adc9", // Derived from component secondary text
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #324d67;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #476a8a;
+        }
+        
+        /* Slider styling */
+        input[type=range] {
+            -webkit-appearance: none;
+            width: 100%;
+            background: transparent;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            background: #137fec;
+            cursor: pointer;
+            margin-top: -8px; 
+            border: 2px solid #fff;
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #324d67;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-white overflow-hidden h-screen flex">
+<!-- Sidebar Navigation -->
+<aside class="w-64 md:w-72 bg-[#111a22] border-r border-[#233648] flex flex-col h-full flex-shrink-0 transition-all">
+<div class="p-6 flex items-center gap-3">
+<div class="bg-primary/20 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined text-3xl">psychology</span>
+</div>
+<h1 class="text-white text-xl font-bold tracking-tight">MindfulAI</h1>
+</div>
+<nav class="flex-1 overflow-y-auto px-4 py-2 space-y-1">
+<!-- Navigation Items -->
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-secondary hover:bg-surface-dark hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white transition-colors">person</span>
+<span class="text-sm font-medium">Account</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg bg-[#233648] text-white shadow-sm ring-1 ring-white/5" href="#">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">psychology_alt</span>
+<span class="text-sm font-medium">AI Preferences</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-secondary hover:bg-surface-dark hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white transition-colors">shield</span>
+<span class="text-sm font-medium">Privacy &amp; Security</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-secondary hover:bg-surface-dark hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white transition-colors">notifications</span>
+<span class="text-sm font-medium">Notifications</span>
+</a>
+<a class="flex items-center gap-3 px-3 py-3 rounded-lg text-text-secondary hover:bg-surface-dark hover:text-white transition-colors group" href="#">
+<span class="material-symbols-outlined group-hover:text-white transition-colors">palette</span>
+<span class="text-sm font-medium">Appearance</span>
+</a>
+</nav>
+<div class="p-4 border-t border-[#233648]">
+<div class="flex items-center gap-3 p-2 rounded-xl bg-surface-dark/50">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-10 w-10 border border-border-dark" data-alt="User profile picture showing a smiling person" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBrqA8-VOuggSZtNoAjaP5Q1L65xc9EcHseRT5uhiFEzZGmlpBEmtIIqC2x6KjAZ0Z4TIcDtpCLSFP07R6G_AsyNttlfgrnI8diElm_-FBgLCdF7J3er6XNYT_b7RP7OM9AiTxJsCmtlHiySH0zoqadUACwsVOhNHIS1ZvcWB9g93LsbVY3WnM6l9oMNay4g6TI0ErgQR3SB0CPRncVpfv3SoTsck6XDol-VFC5msbPcLe5yOM0C7oVIb60MzLqS9maDrApjttznJo");'></div>
+<div class="flex flex-col overflow-hidden">
+<p class="text-white text-sm font-medium leading-none truncate">Alex Johnson</p>
+<p class="text-text-secondary text-xs font-normal mt-1 truncate">Free Plan</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 h-full overflow-y-auto bg-background-dark relative">
+<div class="max-w-4xl mx-auto px-6 py-10 md:px-12 md:py-12">
+<!-- Page Header -->
+<div class="mb-10">
+<h1 class="text-white text-3xl md:text-4xl font-black tracking-tight mb-2">AI Preferences</h1>
+<p class="text-text-secondary text-lg">Customize how your virtual therapist interacts with you.</p>
+</div>
+<div class="space-y-8">
+<!-- Section: Persona -->
+<section class="bg-[#111a22] rounded-xl border border-[#233648] overflow-hidden">
+<div class="p-6 border-b border-[#233648]">
+<h2 class="text-xl font-bold text-white mb-1">Therapist Persona</h2>
+<p class="text-text-secondary text-sm">Choose the interaction style that suits your needs best.</p>
+</div>
+<div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Option 1 -->
+<label class="relative flex cursor-pointer rounded-xl border border-primary bg-primary/10 p-4 shadow-sm focus:outline-none">
+<input checked="" class="sr-only" name="persona" type="radio" value="listener"/>
+<span class="flex flex-1">
+<span class="flex flex-col">
+<span class="block text-sm font-bold text-white mb-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">hearing</span>
+                                        The Empathetic Listener
+                                    </span>
+<span class="block text-sm text-text-secondary">Focuses on validation, active listening, and providing a safe space for you to vent.</span>
+</span>
+</span>
+<span class="material-symbols-outlined text-primary absolute top-4 right-4" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</label>
+<!-- Option 2 -->
+<label class="relative flex cursor-pointer rounded-xl border border-[#324d67] bg-surface-dark p-4 shadow-sm hover:border-text-secondary focus:outline-none transition-colors">
+<input class="sr-only" name="persona" type="radio" value="coach"/>
+<span class="flex flex-1">
+<span class="flex flex-col">
+<span class="block text-sm font-bold text-white mb-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-text-secondary">fitness_center</span>
+                                        The Growth Coach
+                                    </span>
+<span class="block text-sm text-text-secondary">Focuses on actionable advice, goal setting, and constructive reframing of thoughts.</span>
+</span>
+</span>
+</label>
+</div>
+</section>
+<!-- Section: Interaction Settings -->
+<section class="bg-[#111a22] rounded-xl border border-[#233648] overflow-hidden">
+<div class="p-6 border-b border-[#233648]">
+<h2 class="text-xl font-bold text-white mb-1">Interaction Style</h2>
+<p class="text-text-secondary text-sm">Fine-tune the tone and length of responses.</p>
+</div>
+<div class="p-6 space-y-8">
+<!-- Slider: Empathy -->
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<label class="text-white font-medium">Empathy Level</label>
+<span class="text-primary text-sm font-bold bg-primary/10 px-2 py-1 rounded">High</span>
+</div>
+<input class="w-full h-2 bg-[#324d67] rounded-lg appearance-none cursor-pointer" max="100" min="1" type="range" value="80"/>
+<div class="flex justify-between text-xs text-text-secondary">
+<span>Objective</span>
+<span>Balanced</span>
+<span>Deeply Emotional</span>
+</div>
+</div>
+<!-- Slider: Response Length -->
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<label class="text-white font-medium">Response Conciseness</label>
+<span class="text-text-secondary text-sm font-medium bg-surface-dark px-2 py-1 rounded">Balanced</span>
+</div>
+<input class="w-full h-2 bg-[#324d67] rounded-lg appearance-none cursor-pointer" max="100" min="1" type="range" value="50"/>
+<div class="flex justify-between text-xs text-text-secondary">
+<span>Brief</span>
+<span>Detailed</span>
+</div>
+</div>
+<div class="h-px bg-[#233648] w-full"></div>
+<!-- Toggles -->
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-white font-medium">Proactive Check-ins</p>
+<p class="text-text-secondary text-sm">Allow the AI to message you first if you haven't checked in for 2 days.</p>
+</div>
+<button aria-checked="true" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-primary" role="switch" type="button">
+<span class="sr-only">Use setting</span>
+<span aria-hidden="true" class="pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out translate-x-5"></span>
+</button>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-1">
+<p class="text-white font-medium">Daily Mood Summary</p>
+<p class="text-text-secondary text-sm">Receive a generated summary of your mood trends every evening.</p>
+</div>
+<button aria-checked="false" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-[#324d67]" role="switch" type="button">
+<span class="sr-only">Use setting</span>
+<span aria-hidden="true" class="pointer-events-none inline-block h-6 w-6 transform rounded-full bg-gray-300 shadow ring-0 transition duration-200 ease-in-out translate-x-0"></span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Data & Privacy Preview (Since it's a critical part of therapy apps) -->
+<section class="bg-[#111a22] rounded-xl border border-[#233648] overflow-hidden">
+<div class="p-6 border-b border-[#233648]">
+<h2 class="text-xl font-bold text-white mb-1">Privacy Defaults</h2>
+<p class="text-text-secondary text-sm">Control how your conversation data is handled.</p>
+</div>
+<div class="p-6">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<p class="text-white font-medium">Store Chat History</p>
+<span class="material-symbols-outlined text-text-secondary text-[18px]" title="Learn more">info</span>
+</div>
+<p class="text-text-secondary text-sm">Chat history helps the AI remember context. Data is encrypted end-to-end.</p>
+</div>
+<button aria-checked="true" class="relative inline-flex h-7 w-12 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent transition-colors duration-200 ease-in-out focus:outline-none bg-primary" role="switch" type="button">
+<span class="sr-only">Store Chat History</span>
+<span aria-hidden="true" class="pointer-events-none inline-block h-6 w-6 transform rounded-full bg-white shadow ring-0 transition duration-200 ease-in-out translate-x-5"></span>
+</button>
+</div>
+<div class="mt-6 p-4 rounded-lg bg-red-900/10 border border-red-900/30 flex items-start gap-3">
+<span class="material-symbols-outlined text-red-400 mt-0.5">delete_forever</span>
+<div>
+<p class="text-red-400 font-bold text-sm">Clear AI Memory</p>
+<p class="text-red-400/70 text-sm mt-1">This will permanently delete all context the AI has learned about you. This action cannot be undone.</p>
+<button class="mt-3 px-4 py-2 bg-red-600/10 hover:bg-red-600/20 text-red-500 text-sm font-medium rounded-lg transition-colors border border-red-600/20">
+                                     Delete Memory
+                                 </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Actions -->
+<div class="flex justify-end gap-3 pt-4 pb-20">
+<button class="px-6 py-3 rounded-xl bg-surface-dark text-white font-medium hover:bg-[#233648] transition-colors">
+                        Discard Changes
+                    </button>
+<button class="px-6 py-3 rounded-xl bg-primary text-white font-bold shadow-lg shadow-primary/25 hover:bg-blue-600 transition-colors">
+                        Save Preferences
+                    </button>
+</div>
+</div>
+</div>
+</main>
+</body></html>
